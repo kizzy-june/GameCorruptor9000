@@ -15,6 +15,10 @@ public class GameCorruptor9000 {
     public static final String MODID = "gamecorruptor9000";
     public static final Logger LOGGER = LogUtils.getLogger();
 
+    static {
+        EarlyConfig.load();
+    }
+
     public GameCorruptor9000(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(this::commonSetup);
         modEventBus.addListener(this::onModConfigEvent);

@@ -10,7 +10,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 public class GradientNoiseMixin {
    @Inject(method = "wrap",at = @At("RETURN"),cancellable = true)
     private static void removePrecisionAndMultiplyByFour(double in, CallbackInfoReturnable<Double> cir) {
-       double in2 = (int) in;
+       double in2 = (long) in;
        cir.setReturnValue(in2 * 4);
    }
 }

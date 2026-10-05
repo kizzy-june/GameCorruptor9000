@@ -18,7 +18,8 @@
     "DivisorMixin",
     "PoseStackMixin",
     "BufferBuilderMixin",
-    "ClientBootstrapMixin"
+    "ClientBootstrapMixin",
+    "ComponentMixin"
   ],
   "injectors": {
     "defaultRequire": 1

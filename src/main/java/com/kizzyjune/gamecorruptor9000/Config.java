@@ -10,6 +10,7 @@ public class Config {
     public static final ModConfigSpec.BooleanValue ENABLE_RENDERING_CORRUPTIONS;
     public static final ModConfigSpec.BooleanValue ENABLE_LERP_CORRUPTION;
     public static final ModConfigSpec.BooleanValue ENABLE_BINSEARCH_CORRUPTION;
+    public static final ModConfigSpec.BooleanValue CORRUPT_TEXT;
     public static final ModConfigSpec.EnumValue<FLOAT_CLAMP_CORRUPTION_MODE> FLOAT_CLAMP_CORRUPTION_MODE_CONFIG;
     public static final ModConfigSpec.BooleanValue SKIP_CLIENT_BOOTSTRAP;
 
@@ -41,13 +42,17 @@ public class Config {
         SKIP_CLIENT_BOOTSTRAP = BUILDER
                 .comment("Skips client bootstrap \n, completely breaks texture and model loading. \n Requires game restart.")
                 .define("skipClientBootstrap",false);
+        CORRUPT_TEXT = BUILDER
+                .comment("Randomises the characters in text")
+                .define("corruptText",false);
 
 
         SPEC = BUILDER.build();
     }
 
     public static void bakeConfig() {
-        BadWorkaround.writeTrueOrFalse(SKIP_CLIENT_BOOTSTRAP.getAsBoolean());
+        EarlyConfig.write("corruptText", String.valueOf(CORRUPT_TEXT.getAsBoolean()));
+        EarlyConfig.write("skipClientBootstrap", String.valueOf(SKIP_CLIENT_BOOTSTRAP.getAsBoolean()));
 
 
         boolean prevIsRenderingCorruptionsEnabled = isRenderingCorruptionsEnabled;
