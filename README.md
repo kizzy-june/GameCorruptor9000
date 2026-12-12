@@ -1,3 +1,5 @@
+# This mod is discontinued, there will be a new one eventually
+
 
 - This mod is for Neoforge 26.1.2
 
