@@ -12,7 +12,7 @@ public class AvatarRendererMixin {
     private static void makePlayerUpsideDown_lol(CallbackInfoReturnable<Boolean> ci) {
         ci.setReturnValue(true);
 
-        // Makes the player upside-down, with these corruptions it's not really upside-down tho...
+        // Makes the player upside-down, with these corruptions it's not really upside-down though...
 
     }
 }
