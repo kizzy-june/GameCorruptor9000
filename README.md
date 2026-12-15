@@ -1,4 +1,4 @@
-# This mod is discontinued, there will be a new one eventually
+# Never mind lol, we're doin' a comeback!
 
 
 - This mod is for Neoforge 26.1.2
